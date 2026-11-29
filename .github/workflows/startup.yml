@@ -8,11 +8,11 @@ jobs:
       - run: docker compose up --build -d
       - name: Check main screen on published port
         run: |
-          curl --fail --retry 15 --retry-delay 1 --retry-connrefused http://localhost:3000/ | grep 'MeraNishaan'
+          curl --fail --retry 15 --retry-delay 1 --retry-all-errors --output /tmp/desk.html http://127.0.0.1:3000/
+          grep -F 'MeraNishaan' /tmp/desk.html
       - name: Show container logs
         if: always()
         run: docker compose logs
       - name: Stop test container
         if: always()
         run: docker compose down -v
-

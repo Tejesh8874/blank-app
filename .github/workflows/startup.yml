@@ -1,0 +1,18 @@
+name: Verify reviewer startup
+on: [push, workflow_dispatch]
+jobs:
+  compose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build -d
+      - name: Check main screen on published port
+        run: |
+          curl --fail --retry 15 --retry-delay 1 --retry-connrefused http://localhost:3000/ | grep 'MeraNishaan'
+      - name: Show container logs
+        if: always()
+        run: docker compose logs
+      - name: Stop test container
+        if: always()
+        run: docker compose down -v
+

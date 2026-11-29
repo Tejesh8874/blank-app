@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#122e29;background:#f7f5ed}
+body{margin:0}
+header,footer,main{max-width:1120px;margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:22px 32px}
+header{border-bottom:1px solid #bbcbc0}
+header a{font-size:25px;letter-spacing:-1px;font-weight:800;color:#173a31;text-decoration:none}
+header a span{color:#24705b}
+button,select,input,textarea{font:inherit}
+button{cursor:pointer;border:1px solid #a8bab1;border-radius:9px;background:white;padding:10px 16px;color:#19392f;font-weight:650}
+button:hover{background:#e3efe5}
+button:disabled{opacity:.55;cursor:wait}
+main{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;padding:36px 32px}
+aside{background:#154536;color:#fff9e9;border-radius:19px;padding:36px;position:relative;overflow:hidden}
+.route{color:#e4b450;letter-spacing:3px;margin-bottom:35px}
+small{font-size:12px;letter-spacing:1.5px;font-weight:700}
+h1{font-size:clamp(45px,5.4vw,77px);letter-spacing:-4px;line-height:.98;margin:16px 0}
+h1 span{color:#f4b64b}
+aside p{color:#e0eee5;line-height:1.6;max-width:280px}
+.ticket{margin-top:35px;transform:rotate(-3deg);background:#f5c878;color:#263c2c;padding:16px 20px;width:195px;border-radius:5px}
+.ticket b{display:block;font-size:27px;margin:6px 0}
+.barcode{height:13px;background:repeating-linear-gradient(90deg,#284734 0 2px,transparent 2px 5px,#284734 5px 6px,transparent 6px 10px)}
+section{padding:30px;background:white;border:1px solid #ced9cf;border-radius:19px;align-self:start}
+h2{font-size:32px;letter-spacing:-1.4px;margin:12px 0}
+p{line-height:1.5}
+textarea,input,select{border:1px solid #a8bab1;border-radius:8px;padding:10px;background:#fbfcf8;color:inherit}
+textarea,input{width:100%;margin:10px 0}
+textarea{resize:vertical;min-height:85px}
+label{display:block;font-weight:650}
+.primary{background:#175842;color:white;border-color:#175842}
+.primary:hover{background:#124431}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.meta{color:#427159}
+#notice{font-size:14px;color:#794714;margin:8px 0 0}
+article{border-top:1px solid #d2ded3;padding:12px 0}
+code{font-size:20px}
+footer{border-top:1px solid #bbcbc0;font-size:13px}
+@media(max-width:720px){main{grid-template-columns:1fr;padding:18px;gap:15px}aside{padding:20px}.ticket,.route{display:none}h1{font-size:38px;letter-spacing:-2px}h1 br{display:none}aside p{max-width:none;margin:0}section{padding:20px}header,footer{padding:16px}}
+
